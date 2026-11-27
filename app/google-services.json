@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "481704576130",
+    "project_id": "ecocampus-bc0d7",
+    "storage_bucket": "ecocampus-bc0d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:481704576130:android:2f923ed81e60d67bb6209b",
+        "android_client_info": {
+          "package_name": "com.example.espritapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTQAXFzaJNLTrv2eiQiBlYTISEpfNHAC0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

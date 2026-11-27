@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="100dp"
+    android:viewportWidth="200"
+    android:viewportHeight="100">
+    <!-- Bathroom Wall & Mirror -->
+    <path android:fillColor="#E2E8F0" android:pathData="M0,0h200v100H0z"/>
+    <path android:fillColor="#CBD5E1" android:pathData="M10,10h180v35H10z"/>
+    <!-- Sinks Counter -->
+    <path android:fillColor="#94A3B8" android:pathData="M0,45h200v20H0z"/>
+    <!-- Sinks -->
+    <path android:fillColor="#FFFFFF" android:pathData="M30,48m-12,0a12,8 0 1,0 24,0a12,8 0 1,0 -24,0M100,48m-12,0a12,8 0 1,0 24,0a12,8 0 1,0 -24,0M170,48m-12,0a12,8 0 1,0 24,0a12,8 0 1,0 -24,0"/>
+    <!-- Water Faucets & Leak -->
+    <path android:fillColor="#64748B" android:pathData="M28,35h4v13h-4zM98,35h4v13h-4zM168,35h4v13h-4z"/>
+    <path android:fillColor="#0284C7" android:pathData="M30,65c0,4 -3,7 -7,7s-7,-3 -7,-7c0,-6 7,-12 7,-12s7,6 7,12z"/>
+</vector>

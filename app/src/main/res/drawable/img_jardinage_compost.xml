@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="100dp"
+    android:viewportWidth="200"
+    android:viewportHeight="100">
+    <!-- Green garden compost background -->
+    <path android:fillColor="#4CAF50" android:pathData="M0,0h200v100H0z"/>
+    <path android:fillColor="#388E3C" android:pathData="M0,60h200v40H0z"/>
+    <!-- Plant Sprouts -->
+    <path android:fillColor="#81C784" android:pathData="M100,40c-10,-15 -25,-10 -25,5c10,0 25,-5 25,-5z"/>
+    <path android:fillColor="#C8E6C9" android:pathData="M100,40c10,-15 25,-10 25,5c-10,0 -25,-5 -25,-5z"/>
+    <path android:fillColor="#795548" android:pathData="M97,40h6v30h-6z"/>
+</vector>

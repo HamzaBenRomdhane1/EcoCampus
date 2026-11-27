@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="100dp"
+    android:viewportWidth="200"
+    android:viewportHeight="100">
+    <!-- Plastic & Cans recycling background -->
+    <path android:fillColor="#0288D1" android:pathData="M0,0h200v100H0z"/>
+    <!-- Recycling Container -->
+    <path android:fillColor="#0277BD" android:pathData="M50,25h100v60H50z"/>
+    <path android:fillColor="#E0F7FA" android:pathData="M80,35h40v40H80z"/>
+    <path android:fillColor="#0097A7" android:pathData="M100,45l-8,12h16z"/>
+</vector>

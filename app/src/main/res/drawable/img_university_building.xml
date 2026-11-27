@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="100dp"
+    android:viewportWidth="200"
+    android:viewportHeight="100">
+    <!-- Sky -->
+    <path
+        android:fillColor="#BAE6FD"
+        android:pathData="M0,0h200v60H0z"/>
+    <!-- University Stone Facade -->
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M10,20h180v70H10z"/>
+    <path
+        android:fillColor="#78350F"
+        android:pathData="M30,35h40v30H30zM80,35h40v30H80zM130,35h40v30h-40z"/>
+    <!-- UNIVERSITY GARDENS Signboard -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,5h120v25H40z"/>
+    <!-- Grass Base -->
+    <path
+        android:fillColor="#047857"
+        android:pathData="M0,75h200v25H0z"/>
+</vector>

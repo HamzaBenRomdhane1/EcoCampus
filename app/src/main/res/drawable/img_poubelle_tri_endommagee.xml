@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="100dp"
+    android:viewportWidth="200"
+    android:viewportHeight="100">
+    <!-- Damaged recycling bin background -->
+    <path android:fillColor="#059669" android:pathData="M0,0h200v100H0z"/>
+    <!-- Bin structure -->
+    <path android:fillColor="#1D4ED8" android:pathData="M60,30h80v55H60z"/>
+    <path android:fillColor="#F59E0B" android:pathData="M55,20h90v10H55z"/>
+</vector>

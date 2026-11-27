@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="100dp"
+    android:viewportWidth="200"
+    android:viewportHeight="100">
+    <!-- Classroom Wall background -->
+    <path android:fillColor="#F8FAFC" android:pathData="M0,0h200v100H0z"/>
+    <!-- Blue Curtains & Windows -->
+    <path android:fillColor="#1E3A8A" android:pathData="M10,10h35v45H10zM55,10h35v45H55z"/>
+    <path android:fillColor="#93C5FD" android:pathData="M15,15h25v35H15zM60,15h25v35H60z"/>
+    <!-- Red Tables Grid -->
+    <path android:fillColor="#DC2626" android:pathData="M10,65h50v10H10zM70,65h50v10H70zM130,65h50v10h-50z"/>
+    <path android:fillColor="#475569" android:pathData="M15,75h5v20h-5zM50,75h5v20h-5zM75,75h5v20h-5zM110,75h5v20h-5zM135,75h5v20h-5zM170,75h5v20h-5z"/>
+</vector>

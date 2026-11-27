@@ -1,0 +1,44 @@
+package com.example.espritapplication.data.local
+
+import android.content.Context
+import android.content.SharedPreferences
+import com.example.espritapplication.data.model.UserRole
+
+class SessionManager(context: Context) {
+    private val prefs: SharedPreferences = context.getSharedPreferences("ecocampus_session", Context.MODE_PRIVATE)
+
+    companion object {
+        private const val KEY_IS_LOGGED_IN = "is_logged_in"
+        private const val KEY_USER_ID = "user_id"
+        private const val KEY_USER_ROLE = "user_role"
+        private const val KEY_USER_EMAIL = "user_email"
+    }
+
+    fun saveSession(userId: Long, email: String, role: UserRole) {
+        prefs.edit()
+            .putBoolean(KEY_IS_LOGGED_IN, true)
+            .putLong(KEY_USER_ID, userId)
+            .putString(KEY_USER_EMAIL, email)
+            .putString(KEY_USER_ROLE, role.name)
+            .apply()
+    }
+
+    fun clearSession() {
+        prefs.edit().clear().apply()
+    }
+
+    fun isLoggedIn(): Boolean = prefs.getBoolean(KEY_IS_LOGGED_IN, false)
+
+    fun getUserId(): Long = prefs.getLong(KEY_USER_ID, -1L)
+
+    fun getUserEmail(): String = prefs.getString(KEY_USER_EMAIL, "") ?: ""
+
+    fun getUserRole(): UserRole {
+        val roleStr = prefs.getString(KEY_USER_ROLE, UserRole.STUDENT.name) ?: UserRole.STUDENT.name
+        return try {
+            UserRole.valueOf(roleStr)
+        } catch (e: Exception) {
+            UserRole.STUDENT
+        }
+    }
+}

@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="100dp"
+    android:viewportWidth="200"
+    android:viewportHeight="100">
+    <!-- Emerald Background -->
+    <path
+        android:fillColor="#059669"
+        android:pathData="M0,0h200v100H0z"/>
+    <!-- Recycling Bins -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M40,30h35v55H40z"/>
+    <path
+        android:fillColor="#16A34A"
+        android:pathData="M85,30h35v55H85z"/>
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M130,30h35v55h-35z"/>
+    <!-- Recycle Symbol White -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M102.5,45l-5,8h10zM57.5,45l-5,8h10zM147.5,45l-5,8h10z"/>
+</vector>

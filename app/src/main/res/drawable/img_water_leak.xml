@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="100dp"
+    android:viewportWidth="200"
+    android:viewportHeight="100">
+    <!-- Blue Water Background -->
+    <path
+        android:fillColor="#0284C7"
+        android:pathData="M0,0h200v100H0z"/>
+    <!-- Pipe -->
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M0,35h200v30H0z"/>
+    <path
+        android:fillColor="#334155"
+        android:pathData="M80,30h40v40H80z"/>
+    <!-- Water Drops -->
+    <path
+        android:fillColor="#E0F2FE"
+        android:pathData="M100,70c0,5.52 -4.48,10 -10,10s-10,-4.48 -10,-10c0,-8 10,-18 10,-18s10,10 10,18zM120,78c0,4 -3,7 -7,7s-7,-3 -7,-7c0,-6 7,-13 7,-13s7,7 7,13z"/>
+</vector>

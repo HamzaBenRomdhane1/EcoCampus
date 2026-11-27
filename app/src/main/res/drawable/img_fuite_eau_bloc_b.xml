@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="100dp"
+    android:viewportWidth="200"
+    android:viewportHeight="100">
+    <!-- Water pipe leak background -->
+    <path android:fillColor="#0284C7" android:pathData="M0,0h200v100H0z"/>
+    <path android:fillColor="#475569" android:pathData="M0,40h200v20H0z"/>
+    <path android:fillColor="#E0F2FE" android:pathData="M100,60c0,6 -5,10 -10,10s-10,-4 -10,-10c0,-8 10,-16 10,-16s10,8 10,16z"/>
+</vector>

@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="100dp"
+    android:viewportWidth="200"
+    android:viewportHeight="100">
+    <!-- Sky -->
+    <path android:fillColor="#0284C7" android:pathData="M0,0h200v45H0z"/>
+    <!-- White University Building -->
+    <path android:fillColor="#FFFFFF" android:pathData="M0,25h200v45H0z"/>
+    <path android:fillColor="#64748B" android:pathData="M15,35h25v15H15zM55,35h25v15H55zM95,35h25v15H95zM135,35h25v15h-25zM175,35h20v15h-20z"/>
+    <!-- Lawn Green Strip -->
+    <path android:fillColor="#166534" android:pathData="M0,70h200v30H0z"/>
+    <!-- Benches & Trees -->
+    <path android:fillColor="#15803D" android:pathData="M30,68m-12,0a12,12 0 1,0 24,0a12,12 0 1,0 -24,0M170,68m-12,0a12,12 0 1,0 24,0a12,12 0 1,0 -24,0"/>
+    <path android:fillColor="#78350F" android:pathData="M70,80h30v8H70zM120,80h30v8h-30z"/>
+</vector>
